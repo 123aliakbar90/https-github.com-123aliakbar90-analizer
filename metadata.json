@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Social Insight AI",
+  "description": "An AI-powered tool that analyzes social media profile links or images to provide a concise bio and summary using Google Gemini models.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
